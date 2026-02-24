@@ -33,9 +33,9 @@ impl FromStr for OutputFormat {
 #[derive(StructOpt, Debug)]
 #[structopt()]
 enum Cli {
-    /// Log in to Cloudflare via OAuth 2.0 and store the token securely.
+    /// Create a Cloudflare API token and store it securely in the OS keyring.
     Login,
-    /// Revoke the stored OAuth token and remove local credentials.
+    /// Remove the stored API token from the local keyring.
     Logout,
     /// Print a dependency graph of all services in the account.
     Graph {

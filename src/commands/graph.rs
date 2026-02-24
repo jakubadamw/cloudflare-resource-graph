@@ -233,7 +233,7 @@ pub(crate) async fn print_graph(
     root: Option<String>,
     output_format: crate::OutputFormat,
 ) -> Result<()> {
-    let token = crate::auth::get_api_token().await?;
+    let token = crate::auth::get_api_token()?;
     let client = Client::from_token(&token)?;
 
     // Phase 1 has two steps: resolve account ID and list zones.
